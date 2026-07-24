@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PORTAL CIENTÍFICO ITTS SERO • SYSTEM DESIGN & STYLESHEET
+   PORTAL CIENTÍFICO VELOCITTS • SYSTEM DESIGN & STYLESHEET
    Estilo: Revista Científica Minimalista & Museu de História Natural
    Cores: Branco Papel, Verde Botânico Profundo, Dourado Imperial
    ========================================================================== */
@@ -783,7 +783,7 @@ a {
   line-height: 1.6;
 }
 
-/* --- SEÇÃO 3: LINHA DO TEMPO DO ITTS SERO --- */
+/* --- SEÇÃO 3: LINHA DO TEMPO DO VELOCITTS --- */
 .timeline-container {
   position: relative;
   max-width: 900px;

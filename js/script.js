@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PORTAL CIENTÍFICO ITTS SERO • JAVASCRIPT LOGIC
+   PORTAL CIENTÍFICO VELOCITTS • JAVASCRIPT LOGIC
    Interatividade: Modo Escuro, Lightbox, Parallax, Timeline & Animações
    ========================================================================== */
 
@@ -194,7 +194,7 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.addEventListener('click', () => {
       const type = btn.getAttribute('data-share');
       const url = encodeURIComponent(window.location.href);
-      const title = encodeURIComponent('Codorna Italiana e a Origem do ITTS Sero • Portal Científico');
+      const title = encodeURIComponent('Codorna Italiana e a Origem do VelocItts • Portal Científico');
 
       if (type === 'whatsapp') {
         window.open(`https://api.whatsapp.com/send?text=${title}%20${url}`, '_blank');
